@@ -72,17 +72,16 @@ ALGT,Allegiant Travel Company,Industrials,Airlines,Mid Cap
 ALHC,"Alignment Healthcare, Inc.",Health Care,Health Care Providers,Small Cap
 ALK,"Alaska Air Group, Inc.",Industrials,Airlines,Mid Cap
 ALKT,"Alkami Technology, Inc.",Information Technology,Software,Small Cap
-ALM,Almonty Industries Inc.,Materials,Mining & Metals,Mid Cap
+ALM,Almonty Industries Inc.,Materials,Mining & Metals,Small Cap
 ALMR,Alamar Biosciences Inc.,Health Care,Biotechnology,Small Cap
 ALMS,Alumis Inc.,Health Care,Biotechnology,Small Cap
 ALNT,Allient Inc.,Industrials,Electrical Equipment,Small Cap
 ALNY,"Alnylam Pharmaceuticals, Inc.",Health Care,Biotechnology,Large Cap
-ALOY,REalloys Inc.,Materials,Mining & Metals,Small Cap
 ALRM,"Alarm.com Holdings, Inc.",Information Technology,Software,Mid Cap
 ALSN,"Allison Transmission Holdings, Inc.",Consumer Discretionary,Auto Parts,Large Cap
 AM,Antero Midstream Corporation,Energy,"Oil, Gas & Fuels",Mid Cap
 AMAT,"Applied Materials, Inc.",Information Technology,Semiconductors & Chip Equipment,Mega Cap
-AMBA,"Ambarella, Inc.",Information Technology,Semiconductors & Chip Equipment,Mid Cap
+AMBA,"Ambarella, Inc.",Information Technology,Semiconductors & Chip Equipment,Small Cap
 AMBQ,Ambiq Micro Inc.,Information Technology,Semiconductors & Chip Equipment,Small Cap
 AMC,"AMC Entertainment Holdings, Inc.",Consumer Discretionary,Hospitality & Leisure,Mid Cap
 AMCX,AMC Global Media Inc.,Communication Services,Entertainment,Small Cap
@@ -158,6 +157,7 @@ ASTS,"AST SpaceMobile, Inc.",Communication Services,Fixed & Integrated Telecom,L
 ASUR,"Asure Software, Inc.",Information Technology,Software,Small Cap
 ATEC,"Alphatec Holdings, Inc.",Health Care,Medical Devices & Supplies,Small Cap
 ATEN,"A10 Networks, Inc.",Information Technology,Software,Mid Cap
+ATER,"Aterian, Inc.",Information Technology,Electronic Components & Instruments,Small Cap
 ATEX,Anterix Inc.,Communication Services,Fixed & Integrated Telecom,Small Cap
 ATI,ATI Inc.,Materials,Mining & Metals,Large Cap
 ATMU,Atmus Filtration Technologies Inc.,Industrials,Machinery,Mid Cap
@@ -195,7 +195,7 @@ AZO,"AutoZone, Inc.",Consumer Discretionary,Specialty Retail,Large Cap
 AZTA,Azenta Inc.,Health Care,Life Science Tools,Small Cap
 AZZ,AZZ Inc.,Industrials,Electrical Equipment,Mid Cap
 BA,The Boeing Company,Industrials,Aerospace & Defense,Large Cap
-BAH,Booz Allen Hamilton Holding Corporation Class A,Industrials,Professional Services,Mid Cap
+BAH,Booz Allen Hamilton Holding Corporation Class A,Industrials,Professional Services,Large Cap
 BALL,Ball Corporation,Materials,Packaging,Large Cap
 BALY,Bally's Corporation,Consumer Discretionary,Hospitality & Leisure,Small Cap
 BAND,Bandwidth Inc. Class A,Information Technology,Software,Small Cap
@@ -228,6 +228,7 @@ BETA,Beta Technologies Inc.,Industrials,Aerospace & Defense,Mid Cap
 BFAM,Bright Horizons Family Solutions Inc.,Consumer Discretionary,Consumer Services,Mid Cap
 BFLY,"Butterfly Network, Inc.",Health Care,Medical Devices & Supplies,Small Cap
 BG,Bunge Limited,Consumer Staples,Food Products,Large Cap
+BGS,"B&G Foods, Inc.",Consumer Staples,Food Products,Small Cap
 BH,Biglari Holdings Inc.,Consumer Discretionary,Hospitality & Leisure,Small Cap
 BHE,"Benchmark Electronics, Inc.",Information Technology,Electronic Components & Instruments,Mid Cap
 BHVN,Biohaven Pharmaceutical Holding Company Ltd.,Health Care,Biotechnology,Mid Cap
@@ -256,6 +257,7 @@ BMI,"Badger Meter, Inc.",Information Technology,Electronic Components & Instrume
 BMRN,BioMarin Pharmaceutical Inc.,Health Care,Biotechnology,Large Cap
 BMY,Bristol-Myers Squibb Company,Health Care,Pharmaceuticals,Large Cap
 BNED,"Barnes & Noble Education, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
+BNTC,Benitec Biopharma Inc.,Health Care,Biotechnology,Small Cap
 BOBS,Bob's Discount Furniture Inc.,Consumer Discretionary,Specialty Retail,Mid Cap
 BOC,Boston Omaha Corporation,Communication Services,Media,Small Cap
 BOOT,"Boot Barn Holdings, Inc.",Consumer Discretionary,Specialty Retail,Mid Cap
@@ -268,20 +270,20 @@ BRKR,Bruker Corporation,Health Care,Medical Devices & Supplies,Mid Cap
 BRKRP,Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A,Health Care,Biotechnology,Large Cap
 BROS,Dutch Bros Inc.,Consumer Discretionary,Hospitality & Leisure,Mid Cap
 BRUN,Boost Run Inc.,Information Technology,Software,Small Cap
-BRVE,Braveheart Bio Inc.,Health Care,Biotechnology,Small Cap
+BRVE,Braveheart Bio Inc.,Health Care,Biotechnology,Mid Cap
 BRZE,Braze Inc.,Information Technology,Software,Mid Cap
 BSM,"Black Stone Minerals, L.P.",Energy,"Oil, Gas & Fuels",Mid Cap
 BSX,Boston Scientific Corporation,Health Care,Medical Devices & Supplies,Large Cap
 BSY,"Bentley Systems, Incorporated Class B",Information Technology,Software,Large Cap
 BTSG,BrightSpring Health Services Inc.,Health Care,Health Care Providers,Large Cap
 BTSGU,BrightSpring Health Services Inc. Tangible Equity Unit,Health Care,Health Care Providers,Large Cap
-BTU,Peabody Energy Corporation,Energy,"Oil, Gas & Fuels",Small Cap
+BTU,Peabody Energy Corporation,Energy,"Oil, Gas & Fuels",Mid Cap
 BTX,BlackRock Technology and Private Equity Term Trust,,,Small Cap
 BURL,"Burlington Stores, Inc.",Consumer Discretionary,Specialty Retail,Large Cap
 BV,"BrightView Holdings, Inc.",Industrials,Professional Services,Small Cap
 BVS,Bioventus Inc.,Health Care,Biotechnology,Small Cap
 BW,"Babcock & Wilcox Enterprises, I",Industrials,Electrical Equipment,Small Cap
-BWA,BorgWarner Inc.,Consumer Discretionary,Auto Parts,Mid Cap
+BWA,BorgWarner Inc.,Consumer Discretionary,Auto Parts,Large Cap
 BWXT,"BWX Technologies, Inc.",Industrials,Aerospace & Defense,Large Cap
 BXC,BlueLinx Holdings Inc.,Industrials,Building Products,Small Cap
 BYD,Boyd Gaming Corporation,Consumer Discretionary,Hospitality & Leisure,Mid Cap
@@ -296,7 +298,6 @@ CALM,"Cal-Maine Foods, Inc.",Consumer Staples,Food Products,Mid Cap
 CALX,"Calix, Inc.",Information Technology,Networking & Communications Equipment,Mid Cap
 CALY,Callaway Golf Company,Consumer Discretionary,Hospitality & Leisure,Mid Cap
 CAPL,CrossAmerica Partners LP,Energy,"Oil, Gas & Fuels",Small Cap
-CAPR,"Capricor Therapeutics, Inc.",Health Care,Biotechnology,Small Cap
 CAR,"Avis Budget Group, Inc.",Industrials,Rail & Road Transport,Mid Cap
 CARG,"CarGurus, Inc.",Communication Services,Internet Media & Services,Mid Cap
 CARL,Carlsmed Inc.,Health Care,Health Care Technology,Small Cap
@@ -379,7 +380,7 @@ CNMD,CONMED Corporation,Health Care,Medical Devices & Supplies,Small Cap
 CNNE,"Cannae Holdings, Inc.",Consumer Discretionary,Hospitality & Leisure,Small Cap
 CNR,"Core Natural Resources, Inc.",Energy,"Oil, Gas & Fuels",Mid Cap
 CNX,CNX Resources Corporation,Energy,"Oil, Gas & Fuels",Mid Cap
-CNXC,Concentrix Corporation,Information Technology,IT Services,Small Cap
+CNXC,Concentrix Corporation,Information Technology,IT Services,Mid Cap
 CNXN,"PC Connection, Inc.",Information Technology,Electronic Components & Instruments,Mid Cap
 COAG,Hemab Therapeutics Holdings Inc.,Health Care,Biotechnology,Small Cap
 COCO,The Vita Coco Company Inc.,Consumer Staples,Beverages,Mid Cap
@@ -415,7 +416,6 @@ CRK,"Comstock Resources, Inc.",Energy,"Oil, Gas & Fuels",Mid Cap
 CRL,"Charles River Laboratories International, Inc.",Health Care,Life Science Tools,Large Cap
 CRM,"Salesforce, Inc.",Information Technology,Software,Large Cap
 CRMD,CorMedix Inc.,Health Care,Biotechnology,Small Cap
-CRNC,Cerence Inc.,Information Technology,Software,Small Cap
 CROX,"Crocs, Inc.",Consumer Discretionary,Apparel & Luxury Goods,Mid Cap
 CRS,Carpenter Technology Corporation,Materials,Mining & Metals,Large Cap
 CRSR,"Corsair Gaming, Inc.",Information Technology,Computers & Hardware,Small Cap
@@ -525,10 +525,10 @@ DSGN,"Design Therapeutics, Inc.",Health Care,Biotechnology,Small Cap
 DSGR,Distribution Solutions Group Inc.,Industrials,Industrial Distribution & Rental,Small Cap
 DSP,Viant Technology Inc.,Information Technology,Software,Small Cap
 DT,"Dynatrace, Inc.",Information Technology,Software,Large Cap
+DTIL,"Precision BioSciences, Inc.",Health Care,Biotechnology,Small Cap
 DTM,DT Midstream Inc.,Energy,"Oil, Gas & Fuels",Large Cap
 DUOL,Duolingo Inc.,Information Technology,Software,Mid Cap
-DV,"DoubleVerify Holdings, Inc.",Information Technology,Software,Mid Cap
-DVA,DaVita Inc.,Health Care,Health Care Providers,Mid Cap
+DVA,DaVita Inc.,Health Care,Health Care Providers,Large Cap
 DVN,Devon Energy Corporation,Energy,"Oil, Gas & Fuels",Large Cap
 DXC,DXC Technology Co.,Information Technology,IT Services,Mid Cap
 DXCM,"DexCom, Inc.",Health Care,Medical Devices & Supplies,Large Cap
@@ -545,6 +545,7 @@ ECVT,Ecovyst Inc.,Materials,Chemicals,Small Cap
 EEFT,"Euronet Worldwide, Inc.",Information Technology,Software,Mid Cap
 EFOR,Everforth Inc.,Information Technology,IT Services,Small Cap
 EFX,Equifax Inc.,Industrials,Professional Services,Large Cap
+EGG,Enigmatig Limited,Industrials,Professional Services,Small Cap
 EGY,"VAALCO Energy, Inc.",Energy,"Oil, Gas & Fuels",Small Cap
 EHC,Encompass Health Corporation,Health Care,Health Care Providers,Large Cap
 EL,The Estee Lauder Companies Inc.,Consumer Staples,Personal Care,Large Cap
@@ -594,6 +595,7 @@ EVEX,Eve Holding Inc.,Industrials,Aerospace & Defense,Small Cap
 EVGO,EVgo Inc.,Consumer Discretionary,General & Online Retail,Small Cap
 EVH,"Evolent Health, Inc.",Health Care,Health Care Technology,Small Cap
 EVLV,Evolv Technologies Holdings Inc.,Industrials,Commercial Services,Small Cap
+EVMN,Evommune Inc.,Health Care,Biotechnology,Small Cap
 EW,Edwards Lifesciences Corporation,Health Care,Medical Devices & Supplies,Large Cap
 EWTX,"Edgewise Therapeutics, Inc.",Health Care,Biotechnology,Mid Cap
 EXE,Expand Energy Corporation,Energy,"Oil, Gas & Fuels",Large Cap
@@ -691,7 +693,7 @@ GEN,Gen Digital Inc.,Information Technology,Software,Large Cap
 GENB,Generate Biomedicines Inc.,Health Care,Biotechnology,Small Cap
 GEO,"The GEO Group, Inc.",Industrials,Commercial Services,Mid Cap
 GERN,Geron Corporation,Health Care,Biotechnology,Small Cap
-GEV,GE Vernova Inc.,Industrials,Electrical Equipment,Mega Cap
+GEV,GE Vernova Inc.,Industrials,Electrical Equipment,Large Cap
 GEVO,"Gevo, Inc.",Energy,"Oil, Gas & Fuels",Small Cap
 GFF,Griffon Corporation,Industrials,Building Products,Mid Cap
 GFS,GlobalFoundries Inc.,Information Technology,Semiconductors & Chip Equipment,Large Cap
@@ -770,7 +772,6 @@ HL,Hecla Mining Company,Materials,Mining & Metals,Mid Cap
 HLF,Herbalife Ltd.,Consumer Staples,Personal Care,Small Cap
 HLIO,"Helios Technologies, Inc.",Industrials,Machinery,Small Cap
 HLIT,Harmonic Inc.,Information Technology,Networking & Communications Equipment,Small Cap
-HLLY,Holley Inc.,Consumer Discretionary,Auto Parts,Small Cap
 HLMN,Hillman Solutions Corp.,Industrials,Industrial Distribution & Rental,Small Cap
 HLT,Hilton Worldwide Holdings Inc.,Consumer Discretionary,Hospitality & Leisure,Large Cap
 HMH,HMH Holding Inc.,Energy,Oilfield Services & Equipment,Small Cap
@@ -791,7 +792,7 @@ HQY,"HealthEquity, Inc.",Health Care,Health Care Technology,Mid Cap
 HRB,"H&R Block, Inc.",Consumer Discretionary,Consumer Services,Mid Cap
 HRI,Herc Holdings Inc.,Industrials,Commercial Services,Mid Cap
 HRL,Hormel Foods Corporation,Consumer Staples,Food Products,Large Cap
-HRMY,"Harmony Biosciences Holdings, Inc.",Health Care,Biotechnology,Small Cap
+HRMY,"Harmony Biosciences Holdings, Inc.",Health Care,Biotechnology,Mid Cap
 HROW,"Harrow Health, Inc.",Health Care,Pharmaceuticals,Small Cap
 HSIC,"Henry Schein, Inc.",Health Care,Health Care Providers,Mid Cap
 HSTM,"HealthStream, Inc.",Health Care,Health Care Technology,Small Cap
@@ -801,7 +802,7 @@ HTLD,"PetMed Express, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
 HTZ,Hertz Global Holdings Inc,Industrials,Commercial Services,Small Cap
 HUBB,Hubbell Incorporated,Industrials,Electrical Equipment,Large Cap
 HUBG,"Hub Group, Inc.",Industrials,Freight & Logistics,Small Cap
-HUBS,"HubSpot, Inc.",Information Technology,Software,Mid Cap
+HUBS,"HubSpot, Inc.",Information Technology,Software,Large Cap
 HUM,Humana Inc.,Health Care,Health Care Providers,Large Cap
 HUN,Huntsman Corporation,Materials,Chemicals,Small Cap
 HURN,Huron Consulting Group Inc.,Industrials,Professional Services,Mid Cap
@@ -809,6 +810,7 @@ HVT,"Haverty Furniture Companies, Inc.",Consumer Discretionary,Specialty Retail,
 HWKN,"Hawkins, Inc.",Materials,Chemicals,Mid Cap
 HWM,Howmet Aerospace Inc.,Industrials,Aerospace & Defense,Large Cap
 HXL,Hexcel Corporation,Industrials,Aerospace & Defense,Mid Cap
+HY,"Hyster-Yale Materials Handling, Inc.",Industrials,Machinery,Small Cap
 HYLN,Hyliion Holdings Corp.,Consumer Discretionary,Auto Parts,Small Cap
 HYMC,Hycroft Mining Holding Corporation,Materials,Mining & Metals,Small Cap
 HZO,"MarineMax, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
@@ -828,7 +830,7 @@ IDCC,"InterDigital, Inc.",Information Technology,Software,Mid Cap
 IDT,IDT Corporation Class B,Communication Services,Fixed & Integrated Telecom,Small Cap
 IDXX,"IDEXX Laboratories, Inc.",Health Care,Medical Devices & Supplies,Large Cap
 IDYA,"IDEAYA Biosciences, Inc.",Health Care,Biotechnology,Mid Cap
-IEP,Icahn Enterprises L.P.,Industrials,Conglomerates,Mid Cap
+IEP,Icahn Enterprises L.P.,Industrials,Conglomerates,Small Cap
 IESC,"IES Holdings, Inc.",Industrials,Construction & Engineering,Mid Cap
 IEX,IDEX Corporation,Industrials,Machinery,Large Cap
 IFF,International Flavors & Fragrances Inc.,Materials,Chemicals,Large Cap
@@ -837,7 +839,7 @@ IIIV,"i3 Verticals, Inc.",Information Technology,Software,Small Cap
 ILMN,"Illumina, Inc.",Health Care,Life Science Tools,Large Cap
 IMKTA,"Ingles Markets, Incorporated",Consumer Staples,Grocery & Drug Retail,Small Cap
 IMMX,Immix Biopharma Inc.,Health Care,Biotechnology,Small Cap
-IMNM,"Immunome, Inc.",Health Care,Biotechnology,Small Cap
+IMNM,"Immunome, Inc.",Health Care,Biotechnology,Mid Cap
 IMVT,"Immunovant, Inc.",Health Care,Biotechnology,Mid Cap
 INBX,"Inhibrx, Inc.",Health Care,Biotechnology,Small Cap
 INCY,Incyte Corporation,Health Care,Biotechnology,Large Cap
@@ -893,7 +895,6 @@ JBL,Jabil Inc.,Information Technology,Electronic Components & Instruments,Large 
 JBLU,JetBlue Airways Corporation,Industrials,Airlines,Small Cap
 JBSS,"John B. Sanfilippo & Son, Inc.",Consumer Staples,Food Products,Small Cap
 JBTM,JBT Marel Corporation,Industrials,Machinery,Mid Cap
-JILL,"J.Jill, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
 JJSF,J & J Snack Foods Corp.,Consumer Staples,Food Products,Small Cap
 JKHY,"Jack Henry & Associates, Inc.",Information Technology,IT Services,Large Cap
 JMKE,Jersey Mike's Subs Inc.,Consumer Discretionary,Hospitality & Leisure,Mid Cap
@@ -941,7 +942,8 @@ KRO,"Kronos Worldwide, Inc.",Materials,Chemicals,Small Cap
 KRP,"Kimbell Royalty Partners, LP",Energy,"Oil, Gas & Fuels",Small Cap
 KRSA,Korsana Biosciences Inc.,Health Care,Biotechnology,Small Cap
 KRT,"Karat Packaging, Inc.",Materials,Packaging,Small Cap
-KRYS,"Krystal Biotech, Inc.",Health Care,Biotechnology,Mid Cap
+KRUS,"Kura Sushi USA, Inc.",Consumer Discretionary,Hospitality & Leisure,Small Cap
+KRYS,"Krystal Biotech, Inc.",Health Care,Biotechnology,Large Cap
 KSS,Kohl's Corporation,Consumer Discretionary,General & Online Retail,Mid Cap
 KTB,"Kontoor Brands, Inc.",Consumer Discretionary,Apparel & Luxury Goods,Mid Cap
 KTOS,"Kratos Defense & Security Solutions, Inc.",Industrials,Aerospace & Defense,Mid Cap
@@ -950,7 +952,7 @@ KVYO,Klaviyo Inc.,Information Technology,Software,Mid Cap
 KWR,Quaker Houghton,Materials,Chemicals,Mid Cap
 KYMR,"Kymera Therapeutics, Inc.",Health Care,Biotechnology,Large Cap
 LAD,"Lithia Motors, Inc.",Consumer Discretionary,Specialty Retail,Mid Cap
-LASR,"nLIGHT, Inc.",Information Technology,Semiconductors & Chip Equipment,Mid Cap
+LASR,"nLIGHT, Inc.",Information Technology,Semiconductors & Chip Equipment,Small Cap
 LAUR,"Laureate Education, Inc.",Consumer Discretionary,Consumer Services,Mid Cap
 LAW,CS Disco Inc.,Information Technology,Software,Small Cap
 LBRT,Liberty Oilfield Services Inc.,Energy,Oilfield Services & Equipment,Small Cap
@@ -1016,7 +1018,9 @@ LUMN,"Lumen Technologies, Inc.",Communication Services,Fixed & Integrated Teleco
 LUNR,Intuitive Machines Inc.,Industrials,Aerospace & Defense,Mid Cap
 LUV,Southwest Airlines Co.,Industrials,Airlines,Large Cap
 LVS,Las Vegas Sands Corp.,Consumer Discretionary,Hospitality & Leisure,Large Cap
+LVWR,LiveWire Group Inc.,Consumer Discretionary,Automobiles,Small Cap
 LW,"Lamb Weston Holdings, Inc.",Consumer Staples,Food Products,Mid Cap
+LXEO,Lexeo Therapeutics Inc.,Health Care,Biotechnology,Small Cap
 LXRX,"Lexicon Pharmaceuticals, Inc.",Health Care,Biotechnology,Small Cap
 LXU,"LSB Industries, Inc.",Materials,Chemicals,Small Cap
 LYB,LyondellBasell Industries NV,Materials,Chemicals,Large Cap
@@ -1048,7 +1052,7 @@ MBC,MasterBrand Inc.,Industrials,Building Products,Small Cap
 MBGL,Mobility Global Inc.,Industrials,Professional Services,Mid Cap
 MBUU,"Malibu Boats, Inc.",Consumer Discretionary,Leisure Products,Small Cap
 MBX,MBX Biosciences Inc.,Health Care,Biotechnology,Mid Cap
-MCD,McDonald's Corporation,Consumer Discretionary,Hospitality & Leisure,Large Cap
+MCD,McDonald's Corporation,Consumer Discretionary,Hospitality & Leisure,Mega Cap
 MCFT,"Mastercraft Boat Holdings, Inc.",Consumer Discretionary,Leisure Products,Small Cap
 MCHP,Microchip Technology Incorporated,Information Technology,Semiconductors & Chip Equipment,Large Cap
 MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,Information Technology,Semiconductors & Chip Equipment,Large Cap
@@ -1098,7 +1102,6 @@ MMSI,"Merit Medical Systems, Inc.",Health Care,Medical Devices & Supplies,Mid Ca
 MNKD,MannKind Corporation,Health Care,Biotechnology,Small Cap
 MNPR,Monopar Therapeutics Inc.,Health Care,Biotechnology,Small Cap
 MNR,Mach Natural Resources LP Common Units representing Limited Partner Interests,Energy,"Oil, Gas & Fuels",Small Cap
-MNRO,"Monro, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
 MNST,Monster Beverage Corporation,Consumer Staples,Beverages,Large Cap
 MNTN,"MNTN, Inc Class A",Information Technology,Software,Small Cap
 MO,"Altria Group, Inc.",Consumer Staples,Tobacco,Large Cap
@@ -1160,7 +1163,7 @@ NDSN,Nordson Corporation,Industrials,Machinery,Large Cap
 NEM,Newmont Corporation,Materials,Mining & Metals,Large Cap
 NEO,"NeoGenomics, Inc.",Health Care,Biotechnology,Small Cap
 NEOG,Neogen Corporation,Health Care,Life Science Tools,Mid Cap
-NESR,National Energy Services Reunit,Energy,Oilfield Services & Equipment,Mid Cap
+NESR,National Energy Services Reunit,Energy,Oilfield Services & Equipment,Small Cap
 NET,"Cloudflare, Inc.",Information Technology,Software,Large Cap
 NEU,NewMarket Corporation,Materials,Chemicals,Mid Cap
 NEXT,NextDecade Corporation,Energy,"Oil, Gas & Fuels",Small Cap
@@ -1184,6 +1187,7 @@ NOV,NOV Inc.,Energy,Oilfield Services & Equipment,Mid Cap
 NOVT,Novanta Inc.,Information Technology,Electronic Components & Instruments,Mid Cap
 NOVTU,Novanta Inc. Tangible Equity Units,Information Technology,Electronic Components & Instruments,Small Cap
 NOW,"ServiceNow, Inc.",Information Technology,Software,Large Cap
+NPCE,"NeuroPace, Inc.",Health Care,Medical Devices & Supplies,Small Cap
 NPK,"National Presto Industries, Inc.",Industrials,Aerospace & Defense,Small Cap
 NPKI,NPK International Inc.,Energy,Oilfield Services & Equipment,Small Cap
 NPO,"EnPro Industries, Inc.",Industrials,Machinery,Mid Cap
@@ -1265,7 +1269,7 @@ OSIS,"OSI Systems, Inc.",Information Technology,Electronic Components & Instrume
 OSK,Oshkosh Corporation,Industrials,Machinery,Mid Cap
 OSPN,OneSpan Inc.,Information Technology,Software,Small Cap
 OTIS,Otis Worldwide Corporation,Industrials,Machinery,Large Cap
-OUST,"Ouster, Inc.",Information Technology,Electronic Components & Instruments,Mid Cap
+OUST,"Ouster, Inc.",Information Technology,Electronic Components & Instruments,Small Cap
 OVID,Ovid Therapeutics Inc.,Health Care,Biotechnology,Small Cap
 OVV,Ovintiv Inc. (DE),Energy,"Oil, Gas & Fuels",Large Cap
 OXM,"Oxford Industries, Inc.",Consumer Discretionary,Apparel & Luxury Goods,Small Cap
@@ -1290,7 +1294,7 @@ PAYS,"PaySign, Inc.",Industrials,Professional Services,Small Cap
 PAYX,"Paychex, Inc.",Industrials,Professional Services,Large Cap
 PBF,PBF Energy Inc.,Energy,"Oil, Gas & Fuels",Mid Cap
 PBH,Prestige Consumer Healthcare Inc.,Health Care,Health Care Providers,Mid Cap
-PBI,Pitney Bowes Inc.,Industrials,Commercial Services,Small Cap
+PBI,Pitney Bowes Inc.,Industrials,Commercial Services,Mid Cap
 PBLS,Parabilis Medicines Inc.,Health Care,Biotechnology,Mid Cap
 PBT,Permian Basin Royalty Trust,Energy,"Oil, Gas & Fuels",Small Cap
 PBYI,"Puma Biotechnology, Inc.",Health Care,Biotechnology,Small Cap
@@ -1299,7 +1303,7 @@ PCOR,Procore Technologies Inc.,Information Technology,Software,Large Cap
 PCT,"PureCycle Technologies, Inc.",Materials,Chemicals,Small Cap
 PCTTU,"PureCycle Technologies, Inc.",Materials,Chemicals,Small Cap
 PCTY,Paylocity Holding Corporation,Information Technology,Software,Mid Cap
-PCVX,"Vaxcyte, Inc.",Health Care,Biotechnology,Mid Cap
+PCVX,"Vaxcyte, Inc.",Health Care,Biotechnology,Large Cap
 PD,"PagerDuty, Inc.",Information Technology,Software,Small Cap
 PDFS,"PDF Solutions, Inc.",Information Technology,Software,Small Cap
 PEGA,Pegasystems Inc.,Information Technology,Software,Mid Cap
@@ -1320,7 +1324,7 @@ PHM,"PulteGroup, Inc.",Consumer Discretionary,Household Durables,Large Cap
 PHR,"Phreesia, Inc.",Health Care,Health Care Technology,Small Cap
 PI,"Impinj, Inc.",Information Technology,Semiconductors & Chip Equipment,Mid Cap
 PII,Polaris Inc.,Consumer Discretionary,Automobiles,Mid Cap
-PINS,"Pinterest, Inc.",Communication Services,Internet Media & Services,Mid Cap
+PINS,"Pinterest, Inc.",Communication Services,Internet Media & Services,Large Cap
 PKE,Park Aerospace Corp.,Industrials,Aerospace & Defense,Small Cap
 PKG,Packaging Corporation of America,Materials,Packaging,Large Cap
 PKOH,Park-Ohio Holdings Corp.,Industrials,Industrial Distribution & Rental,Small Cap
@@ -1341,6 +1345,7 @@ POOL,Pool Corporation,Consumer Discretionary,Wholesale Distributors,Mid Cap
 POST,"Post Holdings, Inc.",Consumer Staples,Food Products,Mid Cap
 POWI,"Power Integrations, Inc.",Information Technology,Semiconductors & Chip Equipment,Mid Cap
 POWL,"Powell Industries, Inc.",Industrials,Electrical Equipment,Mid Cap
+POWW,Outdoor Holding Company,Industrials,Aerospace & Defense,Small Cap
 POWWP,Outdoor Holding Company - 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock,Industrials,Aerospace & Defense,Mid Cap
 PPC,Pilgrim's Pride Corporation,Consumer Staples,Food Products,Mid Cap
 PPG,"PPG Industries, Inc.",Materials,Chemicals,Large Cap
@@ -1355,6 +1360,7 @@ PRGS,Progress Software Corporation,Information Technology,Software,Small Cap
 PRIM,Primoris Services Corporation,Industrials,Construction & Engineering,Mid Cap
 PRKS,United Parks & Resorts Inc.,Consumer Discretionary,Hospitality & Leisure,Small Cap
 PRLB,"Proto Labs, Inc.",Industrials,Machinery,Small Cap
+PRLD,Prelude Therapeutics Incorporated,Health Care,Biotechnology,Small Cap
 PRM,Perimeter Solutions SA,Materials,Chemicals,Mid Cap
 PRMB,Primo Brands Corporation,Consumer Staples,Beverages,Mid Cap
 PRME,Prime Medicine Inc.,Health Care,Biotechnology,Small Cap
@@ -1412,7 +1418,7 @@ REAL,"The RealReal, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
 REF,Reformation Inc.,Consumer Discretionary,Apparel & Luxury Goods,Small Cap
 REGN,"Regeneron Pharmaceuticals, Inc.",Health Care,Biotechnology,Large Cap
 RELY,Remitly Global Inc.,Information Technology,Software,Mid Cap
-REPL,"Replimune Group, Inc.",Health Care,Biotechnology,Small Cap
+REPL,"Replimune Group, Inc.",Health Care,Biotechnology,Mid Cap
 REPX,"Riley Exploration Permian, Inc.",Energy,"Oil, Gas & Fuels",Small Cap
 RES,"RPC, Inc.",Energy,Oilfield Services & Equipment,Small Cap
 REX,REX American Resources Corporation,Energy,"Oil, Gas & Fuels",Small Cap
@@ -1458,7 +1464,7 @@ RSG,"Republic Services, Inc.",Industrials,Commercial Services,Large Cap
 RSI,"Rush Street Interactive, Inc.",Consumer Discretionary,Hospitality & Leisure,Mid Cap
 RSVR,Reservoir Media Inc.,Communication Services,Entertainment,Small Cap
 RTX,RTX Corporation,Industrials,Aerospace & Defense,Mega Cap
-RUM,RUM Group Inc.,Information Technology,Software,Mid Cap
+RUM,RUM Group Inc.,Information Technology,Software,Small Cap
 RUN,Sunrun Inc.,Information Technology,Computers & Hardware,Small Cap
 RUSHA,"Rush Enterprises, Inc.",Consumer Discretionary,Specialty Retail,Mid Cap
 RUSHB,"Rush Enterprises, Inc.",Consumer Discretionary,Specialty Retail,Mid Cap
@@ -1502,7 +1508,7 @@ SEI,"Solaris Energy Infrastructure, Inc.",Energy,Oilfield Services & Equipment,M
 SENEA,Seneca Foods Corporation,Consumer Staples,Food Products,Small Cap
 SENEB,Seneca Foods Corporation,Consumer Staples,Food Products,Small Cap
 SENS,"Senseonics Holdings, Inc.",Health Care,Medical Devices & Supplies,Small Cap
-SEPN,Septerna Inc.,Health Care,Biotechnology,Small Cap
+SEPN,Septerna Inc.,Health Care,Biotechnology,Mid Cap
 SFD,Smithfield Foods Inc.,Consumer Staples,Food Products,Mid Cap
 SFIX,"Stitch Fix, Inc.",Consumer Discretionary,Specialty Retail,Small Cap
 SFM,"Sprouts Farmers Market, Inc.",Consumer Staples,Grocery & Drug Retail,Mid Cap
@@ -1553,7 +1559,7 @@ SMTI,Sanara MedTech Inc.,Health Care,Medical Devices & Supplies,Small Cap
 SNA,Snap-on Incorporated,Industrials,Machinery,Large Cap
 SNAP,Snap Inc.,Communication Services,Internet Media & Services,Mid Cap
 SNDA,Sonida Senior Living Inc.,Health Care,Health Care Providers,Small Cap
-SNDK,Sandisk Corporation,Information Technology,Computers & Hardware,Mega Cap
+SNDK,Sandisk Corporation,Information Technology,Computers & Hardware,Large Cap
 SNDR,"Schneider National, Inc.",Industrials,Rail & Road Transport,Mid Cap
 SNDX,Syndax Pharmaceuticals Inc,Health Care,Biotechnology,Small Cap
 SNOW,"Snowflake, Inc.",Information Technology,Software,Large Cap
@@ -1561,12 +1567,12 @@ SNPS,"Synopsys, Inc.",Information Technology,Software,Large Cap
 SNX,TD SYNNEX Corporation,Information Technology,IT Services,Large Cap
 SOLV,Solventum Corporation,Health Care,Medical Devices & Supplies,Large Cap
 SON,Sonoco Products Company,Materials,Packaging,Mid Cap
+SONN,The Southern Company,,,Small Cap
 SONO,"Sonos, Inc.",Consumer Discretionary,Household Durables,Mid Cap
 SOUN,SoundHound AI Inc,Information Technology,Software,Small Cap
 SPB,"Spectrum Brands Holdings, Inc.",Consumer Staples,Household Products,Small Cap
 SPCX,Space Exploration Technologies Corp.,Industrials,Aerospace & Defense,Mega Cap
 SPHR,Sphere Entertainment Co.,Consumer Discretionary,Hospitality & Leisure,Mid Cap
-SPIR,Spire Global Inc.,Industrials,Professional Services,Small Cap
 SPRY,ARS Pharmaceuticals Inc.,Health Care,Biotechnology,Small Cap
 SPSC,"SPS Commerce, Inc.",Information Technology,Software,Mid Cap
 SPT,"Sprout Social, Inc.",Information Technology,Software,Small Cap
@@ -1585,7 +1591,7 @@ STAA,STAAR Surgical Company,Health Care,Medical Devices & Supplies,Small Cap
 STDN,Standard Nuclear Inc.,Energy,"Oil, Gas & Fuels",Small Cap
 STLD,"Steel Dynamics, Inc.",Materials,Mining & Metals,Large Cap
 STLN,Starling Oncology Inc.,Health Care,Health Care Providers,Small Cap
-STOK,"Stoke Therapeutics, Inc.",Health Care,Biotechnology,Small Cap
+STOK,"Stoke Therapeutics, Inc.",Health Care,Biotechnology,Mid Cap
 STRA,"Strategic Education, Inc.",Consumer Discretionary,Consumer Services,Small Cap
 STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,Information Technology,Software,Large Cap
 STRD,Strategy Inc,Information Technology,Software,Large Cap
@@ -1629,13 +1635,13 @@ TDW,Tidewater Inc.,Energy,Oilfield Services & Equipment,Mid Cap
 TDY,Teledyne Technologies Incorporated,Information Technology,Electronic Components & Instruments,Large Cap
 TECH,Bio-Techne Corporation,Health Care,Life Science Tools,Large Cap
 TECX,Tectonic Therapeutic Inc.,Health Care,Biotechnology,Small Cap
-TEM,Tempus AI Inc.,Health Care,Health Care Technology,Large Cap
+TEM,Tempus AI Inc.,Health Care,Health Care Technology,Mid Cap
 TENB,"Tenable Holdings, Inc.",Information Technology,Software,Mid Cap
 TER,"Teradyne, Inc.",Information Technology,Semiconductors & Chip Equipment,Large Cap
 TEX,Terex Corporation,Industrials,Machinery,Mid Cap
 TFX,Teleflex Incorporated,Health Care,Medical Devices & Supplies,Mid Cap
 TGT,Target Corporation,Consumer Discretionary,General & Online Retail,Large Cap
-TGTX,"TG Therapeutics, Inc.",Health Care,Biotechnology,Mid Cap
+TGTX,"TG Therapeutics, Inc.",Health Care,Biotechnology,Large Cap
 TH,Target Hospitality Corp.,Energy,Oilfield Services & Equipment,Small Cap
 THC,Tenet Healthcare Corporation,Health Care,Health Care Providers,Large Cap
 THO,"Thor Industries, Inc.",Consumer Discretionary,Automobiles,Mid Cap
@@ -1662,7 +1668,7 @@ TPC,Tutor Perini Corporation,Industrials,Construction & Engineering,Mid Cap
 TPL,Texas Pacific Land Corporation,Energy,"Oil, Gas & Fuels",Large Cap
 TPR,"Tapestry, Inc.",Consumer Discretionary,Apparel & Luxury Goods,Large Cap
 TR,"Tootsie Roll Industries, Inc.",Consumer Staples,Food Products,Mid Cap
-TRAX,First Tracks Biotherapeutics Inc.,Health Care,Biotechnology,Small Cap
+TRAX,First Tracks Biotherapeutics Inc.,Health Care,Biotechnology,Mid Cap
 TRC,Tejon Ranch Co.,Industrials,Conglomerates,Small Cap
 TREX,"Trex Company, Inc.",Industrials,Building Products,Mid Cap
 TRGP,Targa Resources Corp.,Energy,"Oil, Gas & Fuels",Large Cap
@@ -1671,15 +1677,16 @@ TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,Health Care,Pharmaceutica
 TRMB,Trimble Inc.,Information Technology,Electronic Components & Instruments,Large Cap
 TRN,"Trinity Industries, Inc.",Industrials,Rail & Road Transport,Mid Cap
 TRNS,"Transcat, Inc.",Industrials,Industrial Distribution & Rental,Small Cap
+TROX,Tronox Holdings plc,Materials,Chemicals,Small Cap
 TRS,TriMas Corporation,Industrials,Machinery,Small Cap
 TRU,TransUnion,Industrials,Professional Services,Large Cap
-TRVI,"Trevi Therapeutics, Inc.",Health Care,Biotechnology,Small Cap
+TRVI,"Trevi Therapeutics, Inc.",Health Care,Biotechnology,Mid Cap
 TSCO,Tractor Supply Company,Consumer Discretionary,Specialty Retail,Large Cap
 TSHA,"Taysha Gene Therapies, Inc.",Health Care,Biotechnology,Small Cap
 TSLA,"Tesla, Inc.",Consumer Discretionary,Automobiles,Mega Cap
 TSN,"Tyson Foods, Inc. Class A",Consumer Staples,Food Products,Large Cap
 TTAN,ServiceTitan Inc.,Information Technology,Software,Mid Cap
-TTC,The Toro Company,Industrials,Machinery,Mid Cap
+TTC,The Toro Company,Industrials,Machinery,Large Cap
 TTD,"The Trade Desk, Inc.",Information Technology,Software,Mid Cap
 TTEK,"Tetra Tech, Inc.",Industrials,Professional Services,Mid Cap
 TTI,"TETRA Technologies, Inc.",Energy,Oilfield Services & Equipment,Small Cap
@@ -1698,13 +1705,13 @@ TXT,Textron Inc.,Industrials,Aerospace & Defense,Large Cap
 TYL,"Tyler Technologies, Inc.",Information Technology,Software,Large Cap
 TYRA,Tyra Biosciences Inc.,Health Care,Biotechnology,Small Cap
 U,Unity Software Inc.,Information Technology,Software,Large Cap
-UA,"Under Armour, Inc. Class A",Consumer Discretionary,Apparel & Luxury Goods,Small Cap
-UAA,"Under Armour, Inc. Class A",Consumer Discretionary,Apparel & Luxury Goods,Small Cap
+UA,"Under Armour, Inc. Class A",Consumer Discretionary,Apparel & Luxury Goods,Mid Cap
+UAA,"Under Armour, Inc. Class A",Consumer Discretionary,Apparel & Luxury Goods,Mid Cap
 UAL,"United Airlines Holdings, Inc.",Industrials,Airlines,Large Cap
 UAMY,United States Antimony Corporation,Materials,Mining & Metals,Small Cap
 UAN,"CVR Partners, LP",Materials,Chemicals,Small Cap
 UBER,"Uber Technologies, Inc.",Information Technology,Software,Large Cap
-UCTT,"Ultra Clean Holdings, Inc.",Information Technology,Semiconductors & Chip Equipment,Mid Cap
+UCTT,"Ultra Clean Holdings, Inc.",Information Technology,Semiconductors & Chip Equipment,Small Cap
 UEC,Uranium Energy Corp.,Energy,"Oil, Gas & Fuels",Mid Cap
 UFPI,"UFP Industries, Inc.",Materials,Paper & Wood Products,Mid Cap
 UFPT,"UFP Technologies, Inc.",Health Care,Medical Devices & Supplies,Mid Cap
@@ -1736,12 +1743,12 @@ UTI,"Universal Technical Institute, Inc.",Consumer Discretionary,Consumer Servic
 UUUU,Energy Fuels Inc,Energy,"Oil, Gas & Fuels",Small Cap
 UVV,Universal Corporation,Consumer Staples,Tobacco,Small Cap
 VAC,Marriott Vacations Worldwide Corporation,Consumer Discretionary,Hospitality & Leisure,Mid Cap
-VC,Visteon Corporation,Consumer Discretionary,Auto Parts,Mid Cap
+VC,Visteon Corporation,Consumer Discretionary,Auto Parts,Small Cap
 VCEL,Vericel Corporation,Health Care,Biotechnology,Mid Cap
 VCYT,"Veracyte, Inc.",Health Care,Biotechnology,Mid Cap
 VECO,Veeco Instruments Inc.,Information Technology,Semiconductors & Chip Equipment,Mid Cap
 VEEV,Veeva Systems Inc Class A,Health Care,Health Care Technology,Large Cap
-VERA,"Vera Therapeutics, Inc.",Health Care,Biotechnology,Small Cap
+VERA,"Vera Therapeutics, Inc.",Health Care,Biotechnology,Mid Cap
 VERX,"Vertex, Inc.",Information Technology,Software,Mid Cap
 VFC,V.F. Corporation,Consumer Discretionary,Apparel & Luxury Goods,Mid Cap
 VG,Venture Global Inc.,Energy,"Oil, Gas & Fuels",Large Cap
@@ -1840,7 +1847,6 @@ WTS,"Watts Water Technologies, Inc. Class A",Industrials,Machinery,Large Cap
 WTTR,"Select Water Solutions, Inc.",Energy,Oilfield Services & Equipment,Mid Cap
 WWD,"Woodward, Inc.",Industrials,Aerospace & Defense,Large Cap
 WWW,"Wolverine World Wide, Inc.",Consumer Discretionary,Apparel & Luxury Goods,Mid Cap
-WYFI,WhiteFiber Inc.,Information Technology,IT Services,Small Cap
 WYNN,"Wynn Resorts, Limited",Consumer Discretionary,Hospitality & Leisure,Mid Cap
 XE,X-Energy Inc.,Industrials,Electrical Equipment,Mid Cap
 XERS,"Xeris Pharmaceuticals, Inc.",Health Care,Biotechnology,Mid Cap
